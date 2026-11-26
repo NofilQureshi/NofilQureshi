@@ -32,4 +32,4 @@ I combine live, high-pressure enterprise incident triage experience supporting c
 
 ### 📫 Connect With Me
 - **Email:** nofilqureshi1912@gmail.com
-- **LinkedIn:** [linkedin.com/in/<your-linkedin>](https://linkedin.com)
+- **LinkedIn:** www.linkedin.com/in/nofil-qureshi-7b620123a
